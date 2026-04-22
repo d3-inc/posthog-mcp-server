@@ -1,4 +1,4 @@
-# Custom API base URL for self-hosted PostHog instances.
+# Custom API base URL for self-hosted PostHog instances..
 # WARNING: In PostHog Production, do NOT set this - the code automatically handles US/EU routing.
 # See getAuthorizationServerUrl() in src/lib/constants.ts for details.
 POSTHOG_API_BASE_URL=http://localhost:8010
